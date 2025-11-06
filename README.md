@@ -1,7 +1,7 @@
 ## 👋 Olá, eu sou micael
 
 Sou apaixonado por tecnologia, desenvolvimento de software e aprendizado constante.
-Atualmente, estou me dedicando a aprimorar minhas habilidades em [linguagens ou áreas de interesse] e contribuir com projetos open source.
+Atualmente, estou me dedicando a abrender
 
 🚀 Tecnologias e Ferramentas
 
