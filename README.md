@@ -1,16 +1,17 @@
-## Hi there 👋
+## 👋 Olá, eu sou micael
 
-<!--
-**micaelsouzabatista-lgtm/micaelsouzabatista-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou apaixonado por tecnologia, desenvolvimento de software e aprendizado constante.
+Atualmente, estou me dedicando a aprimorar minhas habilidades em [linguagens ou áreas de interesse] e contribuir com projetos open source.
 
-Here are some ideas to get you started:
+🚀 Tecnologias e Ferramentas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Linguagens: Python
+
+🌱 O que estou aprendendo
+
+Atualmente estudando tecnico de TI na instituisao senac
+
+📫 Como me encontrar
+
+📧 E-mail: micaelsouzabatista@gmail.com
+💻 GitHub: github.com/micaelsouzabatista-lgtm
